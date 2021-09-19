@@ -1,5 +1,9 @@
 Welcome to the vapoursynth-classic wiki!
 
+# Goals
+- `doodle2` branch: we strive to provide a bridge between R54 (api3) and R55 (api4) vpy scripts by being compatible with both versions whenever possible. See 
+- `master2` branch: it turns out R54 still beats R55 on all of the production scripts we have tested. We intend to backport important bugfixes from upstream R55. Occasionally, there might be other tweaks to better suit our internal users.
+
 # Branches
 - Upstream tracking branches
   - `master` tracks https://github.com/vapoursynth/vapoursynth/tree/api3 (previously `master`)
@@ -10,5 +14,9 @@ Welcome to the vapoursynth-classic wiki!
 
 # FAQ
 
-1. Why relicense as LGPL v3?
+1. Why forking VS? There are some fundamental disagreements:
+ - vpy-level backward compatibility. The upstream has chosen a path where breaking the user visible API is always justified, we simply can't agree with that, e.g. see the discussion on [PR 739](https://github.com/vapoursynth/vapoursynth/pull/739) and [Issue 736](https://github.com/vapoursynth/vapoursynth/issues/736) for a prime example where API is broken with no justifiable reason whatsoever (basically, because I think the old API does not look nice, so let's break it). Other examples includes removing/deprecating filters despite active usages. Or, just see how many new API breaks since RC has been released.
+ - testing. It is clear to us that the upstream barely tests new code/functionalities (e.g. [#742](https://github.com/vapoursynth/vapoursynth/pull/742), [#740](https://github.com/vapoursynth/vapoursynth/pull/740), [#732](https://github.com/vapoursynth/vapoursynth/pull/732), [#729](https://github.com/vapoursynth/vapoursynth/pull/729), [#725](https://github.com/vapoursynth/vapoursynth/pull/725), [#719](https://github.com/vapoursynth/vapoursynth/pull/719), [#716](https://github.com/vapoursynth/vapoursynth/pull/716), [#713](https://github.com/vapoursynth/vapoursynth/pull/713)) and sometimes, new code does not even compile (e.g. [#728](https://github.com/vapoursynth/vapoursynth/pull/728) and more). After introducing a new filter, testing the simplest use case using all default arguments should not be that much a burden, I assume, yet `SplitPlanes`, `BlankAudio`, `PlaneStats` fails even this.
+
+2. Why relicense as LGPL v3?
 Some necessary packages are Apache 2, e.g. ImageMagick, in order to legally link and distribute the resulting binaries, VS-C must use a license that is compatible with Apache 2, and unfortunately, LGPL v2.1 does not provide this, so we have to upgrade to v3, as allowed by the license header in the source files.

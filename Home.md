@@ -1,7 +1,7 @@
 Welcome to the vapoursynth-classic wiki!
 
 # Goals
-- `doodle2` branch: we strive to provide a bridge between R54 (api3) and R55 (api4) vpy scripts by being compatible with both versions whenever possible. See 
+- `doodle2` branch: we strive to provide a bridge between R54 (api3) and R55 (api4) vpy scripts by being compatible with both versions whenever possible. See [#2](https://github.com/AmusementClub/vapoursynth-classic/issues/2)
 - `master2` branch: it turns out R54 still beats R55 on all of the production scripts we have tested. We intend to backport important bugfixes from upstream R55. Occasionally, there might be other tweaks to better suit our internal users.
 
 # Branches

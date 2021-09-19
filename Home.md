@@ -1,7 +1,12 @@
 Welcome to the vapoursynth-classic wiki!
 
+VS-C is a fork of [VapourSynth](https://github.com/vapoursynth/vapoursynth) and we sincerely thank and appreciate each and every one who contributes to VS. In open source world, sometimes though, we have to agree to disagree, so here we are.
+
+VS-C has no intention to replace VS and we do this to support an orderly transition from R54 to R55 for our users.
+There is no plan to advertise the fork publicly.
+
 # Goals
-- `doodle2` branch: we strive to provide a bridge between R54 (api3) and R55 (api4) vpy scripts by being compatible with both versions whenever possible. See [#2](https://github.com/AmusementClub/vapoursynth-classic/issues/2)
+- `doodle2` branch: we strive to provide a bridge between R54 (api3) and R55 (api4) vpy scripts by being compatible with both versions whenever possible. See [#2](https://github.com/AmusementClub/vapoursynth-classic/issues/2) for a list of fixed (and not-yet-fixed) incompatibilities.
 - `master2` branch: it turns out R54 still beats R55 on all of the production scripts we have tested. We intend to backport important bugfixes from upstream R55. Occasionally, there might be other tweaks to better suit our internal users.
 
 # Branches

@@ -5,7 +5,7 @@ VS-C is a fork of [VapourSynth](https://github.com/vapoursynth/vapoursynth) and 
 VS-C has no intention to replace VS and we do this to support an orderly transition from R54 to R55 for our users.
 There is no plan to advertise the fork publicly.
 
-Originally the goal is to add compatibility patches alone, however, after extensive benchmarking we have identified some particular performance degrading commits in the upstream that we just have to revert. Therefore, VS-C will also contain some tiny performance tweaks that should make it strictly better than the upstream in terms of performance.
+Originally the goal is to add compatibility patches alone, however, after extensive benchmarking we have identified some particular performance degrading commits in the upstream that we just have to revert. Therefore, VS-C will also contain some tiny performance tweaks that should make it strictly better than the upstream in terms of performance. That being said, the primary focus of VS-C is compatibility, not performance, and if you require the ultimate performance over stock R55, please see [VapourSynth-Modern](https://github.com/AmusementClub/VapourSynth-Modern), which provides significant performance improvement over stock R55.
 
 # Goals
 - `doodle2` branch: we strive to provide a bridge between R54 (api3) and R55 (api4) vpy scripts by being compatible with both versions whenever possible. See [#2](https://github.com/AmusementClub/vapoursynth-classic/issues/2) for a list of fixed (and not-yet-fixed) incompatibilities.

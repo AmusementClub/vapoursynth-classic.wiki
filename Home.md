@@ -10,6 +10,10 @@ Originally the goal is to add compatibility patches alone, however, after extens
 # Goals
 - `doodle2` branch: we strive to provide a bridge between R54 (api3) and R55 (api4) vpy scripts by being compatible with both versions whenever possible. See [#2](https://github.com/AmusementClub/vapoursynth-classic/issues/2) for a list of fixed (and not-yet-fixed) incompatibilities.
 - `master2` branch: it turns out R54 still beats R55 on all of the production scripts we have tested. We intend to backport important bugfixes from upstream R55. Occasionally, there might be other tweaks to better suit our internal users.
+- `dev2` branch: aka. VS-C Next. this is where significant development happens. The short-term goals are:
+  - Migrate to meson-based build system (reusing the rejected https://github.com/vapoursynth/vapoursynth/pull/825 started by @HolyWu)
+  - Replace `std.Expr` with feature-rich and more portable lexpr
+  - Replace existing x86-only assembly implementations with lexpr-based implementations so that VS-C works and performs well on non-x86 systems (initial focus is arm64)
 
 # Branches
 - Upstream tracking branches
